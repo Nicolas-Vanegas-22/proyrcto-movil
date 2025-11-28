@@ -1,11 +1,16 @@
 export const Colors = {
-  primary: '#007AFF',
-  secondary: '#5AC8FA',
+  primary: '#A0785D', // Brown from Wild Tour
+  secondary: '#D4A574', // Gold/Orange from Wild Tour
   success: '#34C759',
   warning: '#FF9500',
   error: '#FF3B30',
-  dark: '#000000',
+  dark: '#4A2C2A', // Dark brown
   light: '#FFFFFF',
+  background: '#F5F5F5',
+  inputBackground: '#3C3C3C', // Dark gray for inputs
+  textPrimary: '#4A2C2A',
+  textSecondary: '#8C7B75',
+  textLight: '#FFFFFF',
   gray100: '#F9F9F9',
   gray200: '#EFEFEF',
   gray300: '#D1D1D6',
